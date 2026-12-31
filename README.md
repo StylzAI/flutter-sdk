@@ -1,4 +1,4 @@
-# stylz_sense
+# Stylz Sense for Flutter
 
 Outfit scores, complete the look, similar items, search, Just for you and try-on inside your Flutter app, under your
 own brand. Shoppers see your name, colours and fonts only.
