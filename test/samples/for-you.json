@@ -1,0 +1,102 @@
+{
+  "categories": [
+    {
+      "type": "Tops",
+      "items": [
+        {
+          "id": "66f0c0de0000000000000001",
+          "title": "Rust Block Print Kurta",
+          "imageUrl": "https://example-store.test/images/rust-block-print-kurta.jpg",
+          "productUrl": "https://example-store.test/products/rust-block-print-kurta",
+          "brand": "Neelkamal Studio",
+          "price": 2499,
+          "currency": "INR",
+          "overallScore": 91
+        },
+        {
+          "id": "66f0c0de0000000000000002",
+          "title": "Olive Wrap Top",
+          "imageUrl": "https://example-store.test/images/olive-wrap-top.jpg",
+          "productUrl": "https://example-store.test/products/olive-wrap-top",
+          "brand": "Tarini",
+          "price": 1799,
+          "currency": "INR",
+          "overallScore": 88
+        }
+      ]
+    },
+    {
+      "type": "Accessories",
+      "items": [
+        {
+          "id": "66f0c0de0000000000000006",
+          "title": "Brass Drop Earrings",
+          "imageUrl": "https://example-store.test/images/brass-drop-earrings.jpg",
+          "productUrl": "https://example-store.test/products/brass-drop-earrings",
+          "brand": "Kesar & Co",
+          "price": 899,
+          "currency": "INR",
+          "overallScore": 86
+        }
+      ]
+    },
+    {
+      "type": "Bottoms",
+      "items": [
+        {
+          "id": "66f0c0de0000000000000003",
+          "title": "Camel Linen Palazzo",
+          "imageUrl": "https://example-store.test/images/camel-linen-palazzo.jpg",
+          "productUrl": "https://example-store.test/products/camel-linen-palazzo",
+          "brand": "Tarini",
+          "price": 2199,
+          "currency": "INR",
+          "overallScore": 84
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "66f0c0de0000000000000001",
+      "title": "Rust Block Print Kurta",
+      "imageUrl": "https://example-store.test/images/rust-block-print-kurta.jpg",
+      "productUrl": "https://example-store.test/products/rust-block-print-kurta",
+      "brand": "Neelkamal Studio",
+      "price": 2499,
+      "currency": "INR",
+      "overallScore": 91
+    },
+    {
+      "id": "66f0c0de0000000000000002",
+      "title": "Olive Wrap Top",
+      "imageUrl": "https://example-store.test/images/olive-wrap-top.jpg",
+      "productUrl": "https://example-store.test/products/olive-wrap-top",
+      "brand": "Tarini",
+      "price": 1799,
+      "currency": "INR",
+      "overallScore": 88
+    },
+    {
+      "id": "66f0c0de0000000000000006",
+      "title": "Brass Drop Earrings",
+      "imageUrl": "https://example-store.test/images/brass-drop-earrings.jpg",
+      "productUrl": "https://example-store.test/products/brass-drop-earrings",
+      "brand": "Kesar & Co",
+      "price": 899,
+      "currency": "INR",
+      "overallScore": 86
+    },
+    {
+      "id": "66f0c0de0000000000000003",
+      "title": "Camel Linen Palazzo",
+      "imageUrl": "https://example-store.test/images/camel-linen-palazzo.jpg",
+      "productUrl": "https://example-store.test/products/camel-linen-palazzo",
+      "brand": "Tarini",
+      "price": 2199,
+      "currency": "INR",
+      "overallScore": 84
+    }
+  ],
+  "grouped": false
+}

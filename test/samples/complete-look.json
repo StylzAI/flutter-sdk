@@ -1,0 +1,139 @@
+{
+  "grouped": true,
+  "categories": [
+    {
+      "type": "Warm and easy",
+      "description": "Camel and tan keep the rust as the focus.",
+      "items": [
+        {
+          "id": null,
+          "title": "Rust Block Print Kurta",
+          "imageUrl": "https://example-store.test/images/rust-block-print-kurta.jpg",
+          "productUrl": "https://example-store.test/products/rust-block-print-kurta",
+          "brand": null,
+          "price": null,
+          "currency": null,
+          "overallScore": null
+        },
+        {
+          "id": "66f0c0de0000000000000003",
+          "title": "Camel Linen Palazzo",
+          "imageUrl": "https://example-store.test/images/camel-linen-palazzo.jpg",
+          "productUrl": "https://example-store.test/products/camel-linen-palazzo",
+          "brand": "Tarini",
+          "price": 2199,
+          "currency": "INR",
+          "overallScore": 84
+        },
+        {
+          "id": "66f0c0de0000000000000005",
+          "title": "Tan Leather Jutti",
+          "imageUrl": "https://example-store.test/images/tan-leather-jutti.jpg",
+          "productUrl": "https://example-store.test/products/tan-leather-jutti",
+          "brand": "Paayal",
+          "price": 1599,
+          "currency": "INR",
+          "overallScore": 82
+        }
+      ]
+    },
+    {
+      "type": "Dressed up",
+      "description": "Dark denim and brass take the kurta to dinner.",
+      "items": [
+        {
+          "id": null,
+          "title": "Rust Block Print Kurta",
+          "imageUrl": "https://example-store.test/images/rust-block-print-kurta.jpg",
+          "productUrl": "https://example-store.test/products/rust-block-print-kurta",
+          "brand": null,
+          "price": null,
+          "currency": null,
+          "overallScore": null
+        },
+        {
+          "id": "66f0c0de0000000000000004",
+          "title": "Straight Indigo Jeans",
+          "imageUrl": "https://example-store.test/images/straight-indigo-jeans.jpg",
+          "productUrl": "https://example-store.test/products/straight-indigo-jeans",
+          "brand": "Common Thread",
+          "price": 2999,
+          "currency": "INR",
+          "overallScore": 79
+        },
+        {
+          "id": "66f0c0de0000000000000006",
+          "title": "Brass Drop Earrings",
+          "imageUrl": "https://example-store.test/images/brass-drop-earrings.jpg",
+          "productUrl": "https://example-store.test/products/brass-drop-earrings",
+          "brand": "Kesar & Co",
+          "price": 899,
+          "currency": "INR",
+          "overallScore": 86
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": null,
+      "title": "Rust Block Print Kurta",
+      "imageUrl": "https://example-store.test/images/rust-block-print-kurta.jpg",
+      "productUrl": "https://example-store.test/products/rust-block-print-kurta",
+      "brand": null,
+      "price": null,
+      "currency": null,
+      "overallScore": null
+    },
+    {
+      "id": "66f0c0de0000000000000003",
+      "title": "Camel Linen Palazzo",
+      "imageUrl": "https://example-store.test/images/camel-linen-palazzo.jpg",
+      "productUrl": "https://example-store.test/products/camel-linen-palazzo",
+      "brand": "Tarini",
+      "price": 2199,
+      "currency": "INR",
+      "overallScore": 84
+    },
+    {
+      "id": "66f0c0de0000000000000005",
+      "title": "Tan Leather Jutti",
+      "imageUrl": "https://example-store.test/images/tan-leather-jutti.jpg",
+      "productUrl": "https://example-store.test/products/tan-leather-jutti",
+      "brand": "Paayal",
+      "price": 1599,
+      "currency": "INR",
+      "overallScore": 82
+    },
+    {
+      "id": null,
+      "title": "Rust Block Print Kurta",
+      "imageUrl": "https://example-store.test/images/rust-block-print-kurta.jpg",
+      "productUrl": "https://example-store.test/products/rust-block-print-kurta",
+      "brand": null,
+      "price": null,
+      "currency": null,
+      "overallScore": null
+    },
+    {
+      "id": "66f0c0de0000000000000004",
+      "title": "Straight Indigo Jeans",
+      "imageUrl": "https://example-store.test/images/straight-indigo-jeans.jpg",
+      "productUrl": "https://example-store.test/products/straight-indigo-jeans",
+      "brand": "Common Thread",
+      "price": 2999,
+      "currency": "INR",
+      "overallScore": 79
+    },
+    {
+      "id": "66f0c0de0000000000000006",
+      "title": "Brass Drop Earrings",
+      "imageUrl": "https://example-store.test/images/brass-drop-earrings.jpg",
+      "productUrl": "https://example-store.test/products/brass-drop-earrings",
+      "brand": "Kesar & Co",
+      "price": 899,
+      "currency": "INR",
+      "overallScore": 86
+    }
+  ]
+}

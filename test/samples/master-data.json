@@ -1,0 +1,20 @@
+{
+  "bodyShapes": [
+    {
+      "id": "HOURGLASS",
+      "shape": "Hourglass",
+      "name": "Hourglass",
+      "title": "Balanced shoulders and hips",
+      "description": ["Shoulders and hips are about the same width", "Clearly defined waist"],
+      "gender": "FEMALE"
+    },
+    {
+      "id": "PEAR",
+      "shape": "Pear",
+      "name": "Pear",
+      "title": "Hips wider than shoulders",
+      "description": ["Hips are wider than shoulders", "Defined waist"],
+      "gender": "FEMALE"
+    }
+  ]
+}

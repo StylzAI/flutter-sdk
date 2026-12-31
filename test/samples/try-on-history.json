@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "imageUrl": "https://example-store.test/uploads/try-on-1.jpg",
+      "productUrl": "https://example-store.test/products/rust-block-print-kurta",
+      "garmentImageUrl": "https://example-store.test/images/rust-block-print-kurta.jpg",
+      "updatedOn": "2026-12-20T10:15:00Z"
+    }
+  ],
+  "pageNumber": 1,
+  "totalPages": 1
+}

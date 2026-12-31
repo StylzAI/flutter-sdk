@@ -1,0 +1,30 @@
+Stylz Sense SDK Licence
+
+Copyright (c) 2026 Skanda Styles Private Limited ("Stylz"). All rights reserved.
+
+1. Who may use it. A "Partner" is a business that has a current agreement with Stylz to offer Stylz Sense in its own
+   app. This licence covers Partners, and the developers working for them. Everyone else may read this repository but
+   gets no other rights, beyond those GitHub's terms of service give its users.
+
+2. What Partners may do. While that agreement lasts, a Partner may, free of any further charge under this licence:
+   a. use, copy and modify this software to add Stylz Sense to its own apps; and
+   b. distribute this software, modified or not, in compiled form as part of those apps.
+   This right is non-exclusive, and can't be transferred or sublicensed except to developers working for the Partner.
+
+3. What nobody may do without Stylz's written permission:
+   a. sell this software, or publish or distribute it on its own;
+   b. use it with a service other than Stylz's, or to build a competing one; or
+   c. remove this notice from copies of the source code.
+
+4. Ownership. Stylz keeps all rights in this software that this licence doesn't give. It gives no right to use Stylz's
+   name, logos or trademarks.
+
+5. Third-party material. Some files, such as the Young Serif font in example/assets/fonts, belong to others and are
+   covered by their own licences, which are included with them.
+
+6. Agreements. If a Partner's signed agreement with Stylz says something different, that agreement applies.
+
+7. Ending. These rights end when the Partner's agreement with Stylz ends, or if the Partner breaks this licence.
+
+8. No warranty. This software is provided "as is", without warranty of any kind, express or implied. As far as the law
+   allows, Stylz isn't liable for any claim, damages or other liability arising from this software or its use.

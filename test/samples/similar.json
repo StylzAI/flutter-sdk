@@ -1,0 +1,57 @@
+{
+  "categories": [
+    {
+      "type": "Tops",
+      "items": [
+        {
+          "id": "66f0c0de0000000000000002",
+          "title": "Olive Wrap Top",
+          "imageUrl": "https://example-store.test/images/olive-wrap-top.jpg",
+          "productUrl": "https://example-store.test/products/olive-wrap-top",
+          "brand": "Tarini",
+          "price": 1799,
+          "currency": "INR",
+          "overallScore": 88
+        }
+      ]
+    },
+    {
+      "type": "Dresses",
+      "items": [
+        {
+          "id": "66f0c0de0000000000000007",
+          "title": "Teal Tiered Dress",
+          "imageUrl": "https://example-store.test/images/teal-tiered-dress.jpg",
+          "productUrl": "https://example-store.test/products/teal-tiered-dress",
+          "brand": "Neelkamal Studio",
+          "price": 3499,
+          "currency": "INR",
+          "overallScore": 76
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "66f0c0de0000000000000002",
+      "title": "Olive Wrap Top",
+      "imageUrl": "https://example-store.test/images/olive-wrap-top.jpg",
+      "productUrl": "https://example-store.test/products/olive-wrap-top",
+      "brand": "Tarini",
+      "price": 1799,
+      "currency": "INR",
+      "overallScore": 88
+    },
+    {
+      "id": "66f0c0de0000000000000007",
+      "title": "Teal Tiered Dress",
+      "imageUrl": "https://example-store.test/images/teal-tiered-dress.jpg",
+      "productUrl": "https://example-store.test/products/teal-tiered-dress",
+      "brand": "Neelkamal Studio",
+      "price": 3499,
+      "currency": "INR",
+      "overallScore": 76
+    }
+  ],
+  "grouped": false
+}

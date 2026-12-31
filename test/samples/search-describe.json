@@ -1,0 +1,60 @@
+{
+  "categories": [
+    {
+      "type": "Kurtas",
+      "items": [
+        {
+          "id": "66f0c0de0000000000000001",
+          "title": "Rust Block Print Kurta",
+          "imageUrl": "https://example-store.test/images/rust-block-print-kurta.jpg",
+          "productUrl": "https://example-store.test/products/rust-block-print-kurta",
+          "brand": "Neelkamal Studio",
+          "price": 2499,
+          "currency": "INR",
+          "overallScore": 91
+        }
+      ]
+    },
+    {
+      "type": "Dresses",
+      "items": [
+        {
+          "id": "66f0c0de0000000000000007",
+          "title": "Teal Tiered Dress",
+          "imageUrl": "https://example-store.test/images/teal-tiered-dress.jpg",
+          "productUrl": "https://example-store.test/products/teal-tiered-dress",
+          "brand": "Neelkamal Studio",
+          "price": 3499,
+          "currency": "INR",
+          "overallScore": 76
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "66f0c0de0000000000000001",
+      "title": "Rust Block Print Kurta",
+      "imageUrl": "https://example-store.test/images/rust-block-print-kurta.jpg",
+      "productUrl": "https://example-store.test/products/rust-block-print-kurta",
+      "brand": "Neelkamal Studio",
+      "price": 2499,
+      "currency": "INR",
+      "overallScore": 91
+    },
+    {
+      "id": "66f0c0de0000000000000007",
+      "title": "Teal Tiered Dress",
+      "imageUrl": "https://example-store.test/images/teal-tiered-dress.jpg",
+      "productUrl": "https://example-store.test/products/teal-tiered-dress",
+      "brand": "Neelkamal Studio",
+      "price": 3499,
+      "currency": "INR",
+      "overallScore": 76
+    }
+  ],
+  "query": {
+    "mode": "describe",
+    "prompt": "something for a haldi"
+  }
+}

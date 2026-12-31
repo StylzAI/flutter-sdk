@@ -1,0 +1,52 @@
+{
+  "partner": "example-store",
+  "enabled": true,
+  "storeUrl": "https://example-store.test",
+  "assetBaseUrl": "https://sense.stylz.in/partners/assets/",
+  "brand": {
+    "name": "Example Store",
+    "logoUrl": "https://example-store.test/images/logo.svg",
+    "colors": {
+      "primary": "#1F1F1F",
+      "onPrimary": "#FFFFFF",
+      "accent": "#B4552D",
+      "surface": "#FFFFFF",
+      "surfaceMuted": "#F5F2EE",
+      "text": "#1F1F1F",
+      "textMuted": "#6F6A64",
+      "border": "#E3DDD5"
+    },
+    "fonts": {
+      "heading": "Playfair Display",
+      "body": "Inter",
+      "stylesheetUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600&display=swap"
+    },
+    "cornerRadius": 8
+  },
+  "links": {
+    "terms": "https://example-store.test/terms",
+    "privacy": "https://example-store.test/privacy",
+    "support": "https://example-store.test/contact"
+  },
+  "features": {
+    "search": true,
+    "photoSearchSimilar": true,
+    "photoSearchComplete": true,
+    "voiceSearch": true,
+    "justForYou": true,
+    "outfitScoreProductPage": true,
+    "outfitScoreCatalog": true,
+    "completeTheLook": true,
+    "completeTheLookMaxCombinations": 4,
+    "similar": true,
+    "similarMaxItems": 4,
+    "tryOn": true,
+    "introBanner": false,
+    "productBrand": true
+  },
+  "entryPoint": {
+    "mode": "search",
+    "label": "Ask your stylist…"
+  },
+  "shopperGender": null
+}

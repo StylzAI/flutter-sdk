@@ -1,0 +1,30 @@
+{
+  "kind": "detected",
+  "providedImage": "https://example-store.test/uploads/photo.jpg",
+  "items": [
+    {
+      "label": "Kurta",
+      "segment": {
+        "category": "Traditional",
+        "subCategory": "Kurta",
+        "itemName": "Printed kurta",
+        "imageUrl": "https://example-store.test/uploads/photo-kurta.jpg",
+        "colour": "#A4532B",
+        "occasion": "Festive",
+        "event": "Haldi"
+      }
+    },
+    {
+      "label": "Trousers",
+      "segment": {
+        "category": "Bottoms",
+        "subCategory": "Trousers",
+        "itemName": "Straight trousers",
+        "imageUrl": "https://example-store.test/uploads/photo-trousers.jpg",
+        "colour": "#C9A27A",
+        "occasion": "Festive",
+        "event": "Haldi"
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "images": [
+    {
+      "imageId": "photo_00000001",
+      "imageUrl": "https://example-store.test/uploads/me-1.jpg"
+    },
+    {
+      "imageId": "photo_00000002",
+      "imageUrl": "https://example-store.test/uploads/me-2.jpg"
+    }
+  ]
+}

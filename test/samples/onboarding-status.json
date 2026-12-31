@@ -1,0 +1,10 @@
+{
+  "step": "faceScan",
+  "faceScanCompleted": false,
+  "profile": {
+    "name": "Asha",
+    "email": null,
+    "gender": "FEMALE",
+    "bodyShapeId": "HOURGLASS"
+  }
+}

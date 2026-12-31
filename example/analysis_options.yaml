@@ -1,0 +1,9 @@
+include: ../analysis_options.yaml
+
+analyzer:
+  errors:
+    # Flutter 3.47 deprecated package:flutter/material.dart, but its replacement doesn't work on older versions.
+    deprecated_member_use: ignore
+  exclude:
+    - android/**
+    - ios/**

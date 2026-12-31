@@ -1,0 +1,31 @@
+{
+  "overallScore": 91,
+  "style": "Contemporary ethnic",
+  "idealFor": "Festive lunches and family evenings",
+  "styleAdvice": "Keep the bottoms plain and let the print lead.",
+  "feedback": "The warm rust sits close to your best colours.",
+  "components": [
+    {
+      "name": "Colour",
+      "suggestion": "Pair it with camel or olive.",
+      "metrics": [
+        {
+          "name": "Color",
+          "score": 94,
+          "description": "Rust is in your seasonal palette."
+        }
+      ]
+    },
+    {
+      "name": "Fit",
+      "suggestion": "Belt it at the waist.",
+      "metrics": [
+        {
+          "name": "Fit",
+          "score": 87,
+          "description": "The straight cut follows your frame."
+        }
+      ]
+    }
+  ]
+}
